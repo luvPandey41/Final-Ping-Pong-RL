@@ -1,0 +1,54 @@
+[
+  {
+    "gain": 1.2,
+    "followups": 7.0,
+    "paddle_hits_ge9": 0,
+    "contact_count": 10,
+    "out_v_mean": [
+      -0.807,
+      2.258,
+      1.176
+    ],
+    "recv_x": -0.279,
+    "recv_dist": 0.5772842743906155
+  },
+  {
+    "gain": 2.0,
+    "followups": 7.0,
+    "paddle_hits_ge9": 0,
+    "contact_count": 10,
+    "out_v_mean": [
+      -0.776,
+      2.054,
+      1.167
+    ],
+    "recv_x": null,
+    "recv_dist": null
+  },
+  {
+    "gain": 4.0,
+    "followups": 7.0,
+    "paddle_hits_ge9": 0,
+    "contact_count": 10,
+    "out_v_mean": [
+      -0.687,
+      1.437,
+      1.133
+    ],
+    "recv_x": null,
+    "recv_dist": null
+  },
+  {
+    "gain": 8.0,
+    "followups": 7.0,
+    "paddle_hits_ge9": 0,
+    "contact_count": 10,
+    "out_v_mean": [
+      -0.614,
+      1.285,
+      1.087
+    ],
+    "recv_x": null,
+    "recv_dist": null
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "checkpoint": "models/policy.v67.seventh-touch.pt",
+  "episodes_per_candidate": 20,
+  "seed": 1,
+  "results_ranked": [
+    {
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        0.0
+      ],
+      "lift_target_mps": 3.2,
+      "strike_window_s": 0.12,
+      "lateral_target_mps": -1.0,
+      "episodes": 20,
+      "mean_followup_touches": 7.0,
+      "reach_ninth_paddle_hit_rate": 0.0,
+      "reach_tenth_paddle_hit_rate": 0.0,
+      "eighth_contact_n": 20,
+      "wall_reachable_rate": 1.0,
+      "mean_outgoing_forward_mps": 2.04,
+      "mean_outgoing_vertical_mps": 1.145,
+      "mean_stroke_speed": 0.4719386579353057,
+      "mean_predicted_wall_z_m": 0.20000000000000004,
+      "legal_table_bounce_rate": 1.0,
+      "next_intercept_valid_rate": 1.0,
+      "mean_next_intercept_x_m": -0.16999999999999998,
+      "mean_next_intercept_distance_m": 0.4265356541227662,
+      "mean_next_intercept_time_s": 0.23500000000000004,
+      "ending_counts": {
+        "ground": 20
+      }
+    },
+    {
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "lift_target_mps": 3.2,
+      "strike_window_s": 0.12,
+      "lateral_target_mps": -0.5,
+      "episodes": 20,
+      "mean_followup_touches": 7.0,
+      "reach_ninth_paddle_hit_rate": 0.0,
+      "reach_tenth_paddle_hit_rate": 0.0,
+      "eighth_contact_n": 20,
+      "wall_reachable_rate": 1.0,
+      "mean_outgoing_forward_mps": 2.037,
+      "mean_outgoing_vertical_mps": 1.1439999999999997,
+      "mean_stroke_speed": 0.47051068334214774,
+      "mean_predicted_wall_z_m": 0.19899999999999998,
+      "legal_table_bounce_rate": 1.0,
+      "next_intercept_valid_rate": 1.0,
+      "mean_next_intercept_x_m": -0.31700000000000006,
+      "mean_next_intercept_distance_m": 0.5964074609645678,
+      "mean_next_intercept_time_s": 0.4800000000000001,
+      "ending_counts": {
+        "ground": 20
+      }
+    },
+    {
+      "action": [
+        1.0,
+        1.0,
+        -1.0,
+        -1.0
+      ],
+      "lift_target_mps": 3.2,
+      "strike_window_s": 0.12,
+      "lateral_target_mps": -1.5,
+      "episodes": 20,
+      "mean_followup_touches": 7.0,
+      "reach_ninth_paddle_hit_rate": 0.0,
+      "reach_tenth_paddle_hit_rate": 0.0,
+      "eighth_contact_n": 20,
+      "wall_reachable_rate": 1.0,
+      "mean_outgoing_forward_mps": 2.0439999999999996,
+      "mean_outgoing_vertical_mps": 1.145,
+      "mean_stroke_speed": 0.47334446530496804,
+      "mean_predicted_wall_z_m": 0.201,
+      "legal_table_bounce_rate": 1.0,
+      "next_intercept_valid_rate": 0.0,
+      "mean_next_intercept_x_m": null,
+      "mean_next_intercept_distance_m": null,
+      "mean_next_intercept_time_s": null,
+      "ending_counts": {
+        "ground": 20
+      }
+    }
+  ]
+}

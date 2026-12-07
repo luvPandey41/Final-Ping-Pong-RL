@@ -209,9 +209,9 @@
 
   <contact>
     <exclude body1="Base" body2="Rotation_Pitch"/>
-    <!-- Reduce the normal bounce from the massive paddle against the light ball. -->
+    <!-- Keep the paddle contact compliant while allowing a useful table-tennis rebound. -->
     <pair geom1="ball_geom" geom2="pingpong_paddle"
-          solref="0.01 0.5"
+          solref="0.01 0.15"
           solimp="0.95 0.99 0.001"/>
   </contact>
 

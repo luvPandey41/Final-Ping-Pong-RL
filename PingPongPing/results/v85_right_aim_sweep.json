@@ -1,0 +1,104 @@
+[
+  {
+    "action": -0.5,
+    "target": 2.0,
+    "followups": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.756,
+      1.916,
+      1.126
+    ],
+    "valid_receive_n": 10,
+    "receive_x": -0.259,
+    "receive_dist": 0.5430809879576499,
+    "endings": {
+      "ground": 10
+    }
+  },
+  {
+    "action": 0.0,
+    "target": 4.0,
+    "followups": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.672,
+      1.624,
+      0.939
+    ],
+    "valid_receive_n": 0,
+    "receive_x": null,
+    "receive_dist": null,
+    "endings": {
+      "table_before_wall": 10
+    }
+  },
+  {
+    "action": 0.25,
+    "target": 5.0,
+    "followups": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.709,
+      1.72,
+      0.778
+    ],
+    "valid_receive_n": 0,
+    "receive_x": null,
+    "receive_dist": null,
+    "endings": {
+      "table_before_wall": 10
+    }
+  },
+  {
+    "action": 0.5,
+    "target": 6.0,
+    "followups": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.77,
+      1.924,
+      0.534
+    ],
+    "valid_receive_n": 0,
+    "receive_x": null,
+    "receive_dist": null,
+    "endings": {
+      "table_before_wall": 10
+    }
+  },
+  {
+    "action": 0.75,
+    "target": 7.0,
+    "followups": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.862,
+      2.253,
+      0.208
+    ],
+    "valid_receive_n": 0,
+    "receive_x": null,
+    "receive_dist": null,
+    "endings": {
+      "table_before_wall": 10
+    }
+  },
+  {
+    "action": 1.0,
+    "target": 8.0,
+    "followups": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -1.193,
+      3.434,
+      -0.468
+    ],
+    "valid_receive_n": 0,
+    "receive_x": null,
+    "receive_dist": null,
+    "endings": {
+      "table_before_wall": 10
+    }
+  }
+]

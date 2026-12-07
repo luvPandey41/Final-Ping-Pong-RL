@@ -1,0 +1,119 @@
+{
+  "checkpoint": "models/policy.v67.seventh-touch.pt",
+  "episodes_per_candidate": 20,
+  "seed": 1,
+  "results_ranked": [
+    {
+      "lift_target_mps": 3.2,
+      "episodes": 20,
+      "mean_followup_touches": 6.0,
+      "reach_eighth_paddle_hit_rate": 0.0,
+      "sixth_contact_n": 20,
+      "wall_reachable_rate": 1.0,
+      "mean_outgoing_forward_mps": 2.1670000000000003,
+      "mean_outgoing_vertical_mps": 0.6660000000000001,
+      "mean_predicted_wall_z_m": 0.06699999999999999,
+      "legal_table_bounce_rate": 1.0,
+      "next_intercept_valid_rate": 1.0,
+      "ending_counts": {
+        "table_before_wall": 20
+      }
+    },
+    {
+      "lift_target_mps": 2.8,
+      "episodes": 20,
+      "mean_followup_touches": 6.0,
+      "reach_eighth_paddle_hit_rate": 0.0,
+      "sixth_contact_n": 20,
+      "wall_reachable_rate": 1.0,
+      "mean_outgoing_forward_mps": 3.1289999999999996,
+      "mean_outgoing_vertical_mps": 0.6020000000000001,
+      "mean_predicted_wall_z_m": 0.145,
+      "legal_table_bounce_rate": 1.0,
+      "next_intercept_valid_rate": 0.0,
+      "ending_counts": {
+        "ground": 20
+      }
+    },
+    {
+      "lift_target_mps": 3.0,
+      "episodes": 20,
+      "mean_followup_touches": 6.0,
+      "reach_eighth_paddle_hit_rate": 0.0,
+      "sixth_contact_n": 20,
+      "wall_reachable_rate": 1.0,
+      "mean_outgoing_forward_mps": 2.3740000000000006,
+      "mean_outgoing_vertical_mps": 0.6319999999999999,
+      "mean_predicted_wall_z_m": 0.089,
+      "legal_table_bounce_rate": 1.0,
+      "next_intercept_valid_rate": 0.0,
+      "ending_counts": {
+        "table_before_wall": 20
+      }
+    },
+    {
+      "lift_target_mps": 3.6,
+      "episodes": 20,
+      "mean_followup_touches": 6.0,
+      "reach_eighth_paddle_hit_rate": 0.0,
+      "sixth_contact_n": 20,
+      "wall_reachable_rate": 1.0,
+      "mean_outgoing_forward_mps": 2.433,
+      "mean_outgoing_vertical_mps": 0.8829999999999998,
+      "mean_predicted_wall_z_m": 0.16299999999999998,
+      "legal_table_bounce_rate": 1.0,
+      "next_intercept_valid_rate": 0.0,
+      "ending_counts": {
+        "table_before_wall": 20
+      }
+    },
+    {
+      "lift_target_mps": 3.4,
+      "episodes": 20,
+      "mean_followup_touches": 5.0,
+      "reach_eighth_paddle_hit_rate": 0.0,
+      "sixth_contact_n": 20,
+      "wall_reachable_rate": 1.0,
+      "mean_outgoing_forward_mps": 2.0810000000000004,
+      "mean_outgoing_vertical_mps": 0.7159999999999999,
+      "mean_predicted_wall_z_m": 0.06400000000000002,
+      "legal_table_bounce_rate": 1.0,
+      "next_intercept_valid_rate": 0.0,
+      "ending_counts": {
+        "ground": 20
+      }
+    },
+    {
+      "lift_target_mps": 3.8,
+      "episodes": 20,
+      "mean_followup_touches": 5.0,
+      "reach_eighth_paddle_hit_rate": 0.0,
+      "sixth_contact_n": 20,
+      "wall_reachable_rate": 0.0,
+      "mean_outgoing_forward_mps": 1.8669999999999998,
+      "mean_outgoing_vertical_mps": 0.869,
+      "mean_predicted_wall_z_m": 0.06200000000000001,
+      "legal_table_bounce_rate": 1.0,
+      "next_intercept_valid_rate": 0.0,
+      "ending_counts": {
+        "ground": 20
+      }
+    },
+    {
+      "lift_target_mps": 4.0,
+      "episodes": 20,
+      "mean_followup_touches": 5.0,
+      "reach_eighth_paddle_hit_rate": 0.0,
+      "sixth_contact_n": 20,
+      "wall_reachable_rate": 0.0,
+      "mean_outgoing_forward_mps": 1.9789999999999999,
+      "mean_outgoing_vertical_mps": 0.9099999999999999,
+      "mean_predicted_wall_z_m": 0.10400000000000001,
+      "legal_table_bounce_rate": 0.0,
+      "next_intercept_valid_rate": null,
+      "ending_counts": {
+        "illegal_table_bounce": 20
+      }
+    }
+  ]
+}

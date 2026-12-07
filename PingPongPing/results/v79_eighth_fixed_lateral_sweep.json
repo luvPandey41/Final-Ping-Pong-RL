@@ -1,0 +1,119 @@
+[
+  {
+    "desired_lateral_mps": -8.0,
+    "followups_mean": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.801,
+      1.553,
+      1.082
+    ],
+    "wall_rate": 0.0,
+    "receive_x": null,
+    "receive_distance": null
+  },
+  {
+    "desired_lateral_mps": -6.0,
+    "followups_mean": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.866,
+      2.053,
+      1.167
+    ],
+    "wall_rate": 1.0,
+    "receive_x": -0.253,
+    "receive_distance": 0.5034722160028005
+  },
+  {
+    "desired_lateral_mps": -4.0,
+    "followups_mean": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.888,
+      2.779,
+      1.292
+    ],
+    "wall_rate": 1.0,
+    "receive_x": -0.26,
+    "receive_distance": 0.38841649975770215
+  },
+  {
+    "desired_lateral_mps": -2.0,
+    "followups_mean": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.865,
+      2.636,
+      1.249
+    ],
+    "wall_rate": 1.0,
+    "receive_x": -0.269,
+    "receive_distance": 0.4089623103141431
+  },
+  {
+    "desired_lateral_mps": 0.0,
+    "followups_mean": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.793,
+      2.16,
+      1.168
+    ],
+    "wall_rate": 1.0,
+    "receive_x": -0.298,
+    "receive_distance": 0.5323677074011207
+  },
+  {
+    "desired_lateral_mps": 2.0,
+    "followups_mean": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.718,
+      1.858,
+      0.99
+    ],
+    "wall_rate": 1.0,
+    "receive_x": null,
+    "receive_distance": null
+  },
+  {
+    "desired_lateral_mps": 4.0,
+    "followups_mean": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -1.078,
+      2.834,
+      -0.282
+    ],
+    "wall_rate": 0.0,
+    "receive_x": null,
+    "receive_distance": null
+  },
+  {
+    "desired_lateral_mps": 6.0,
+    "followups_mean": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.908,
+      1.448,
+      -0.155
+    ],
+    "wall_rate": 0.0,
+    "receive_x": null,
+    "receive_distance": null
+  },
+  {
+    "desired_lateral_mps": 8.0,
+    "followups_mean": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -1.177,
+      1.115,
+      -0.414
+    ],
+    "wall_rate": 0.0,
+    "receive_x": null,
+    "receive_distance": null
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "gain": -0.6,
+    "followups": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.811,
+      1.944,
+      0.547
+    ],
+    "receive_x": null,
+    "receive_dist": null,
+    "valid": 0
+  },
+  {
+    "gain": -1.2,
+    "followups": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.811,
+      1.944,
+      0.547
+    ],
+    "receive_x": null,
+    "receive_dist": null,
+    "valid": 0
+  },
+  {
+    "gain": -2.0,
+    "followups": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.811,
+      1.944,
+      0.547
+    ],
+    "receive_x": null,
+    "receive_dist": null,
+    "valid": 0
+  },
+  {
+    "gain": -4.0,
+    "followups": 7.0,
+    "hits_ge9": 0,
+    "out_v": [
+      -0.698,
+      1.689,
+      0.828
+    ],
+    "receive_x": null,
+    "receive_dist": null,
+    "valid": 0
+  }
+]

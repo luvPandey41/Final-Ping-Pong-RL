@@ -1,0 +1,407 @@
+[
+  {
+    "action": [
+      -1.0,
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.266,
+    "receive_distance": 0.41915704629546313,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      -1.0,
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.28,
+    "receive_distance": 0.42253556857740604,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      -1.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.244,
+    "receive_distance": 0.5120962632216854,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      -1.0,
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.26,
+    "receive_distance": 0.3605141012620806,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      -1.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.13,
+    "receive_distance": 0.3528000801101019,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      -1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": null,
+    "receive_distance": null,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      -1.0,
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.26,
+    "receive_distance": 0.38809471974322785,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      -1.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.215,
+    "receive_distance": 0.34421139747939433,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      -1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": null,
+    "receive_distance": null,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      0.0,
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": null,
+    "receive_distance": null,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      0.0,
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.268,
+    "receive_distance": 0.4421845210083801,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      0.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.324,
+    "receive_distance": 0.5709243149568092,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      0.0,
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.26,
+    "receive_distance": 0.33343898521722065,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.149,
+    "receive_distance": 0.36515664000129094,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      0.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": null,
+    "receive_distance": null,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      0.0,
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.26,
+    "receive_distance": 0.38819013746471176,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      0.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.20600000000000002,
+    "receive_distance": 0.33534884176255725,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      0.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.315,
+    "receive_distance": 0.5612333614441316,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      1.0,
+      1.0,
+      -1.0,
+      -1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.274,
+    "receive_distance": 0.4552917017471304,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      1.0,
+      1.0,
+      -1.0,
+      0.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.258,
+    "receive_distance": 0.4592843225055023,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      1.0,
+      1.0,
+      -1.0,
+      1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.304,
+    "receive_distance": 0.5598551596668784,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      1.0,
+      1.0,
+      0.0,
+      -1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.26,
+    "receive_distance": 0.3092807776867136,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      1.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.171,
+    "receive_distance": 0.38911823903585696,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      1.0,
+      1.0,
+      0.0,
+      1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": null,
+    "receive_distance": null,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      1.0,
+      1.0,
+      1.0,
+      -1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.26,
+    "receive_distance": 0.3882844636603572,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      1.0,
+      1.0,
+      1.0,
+      0.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": -0.197,
+    "receive_distance": 0.3284121123816628,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  },
+  {
+    "action": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "mean_hits": 8.0,
+    "max_hits": 8,
+    "hits_ge9": 0,
+    "receive_x": null,
+    "receive_distance": null,
+    "contact_count": 5,
+    "wall_rate": 1.0
+  }
+]

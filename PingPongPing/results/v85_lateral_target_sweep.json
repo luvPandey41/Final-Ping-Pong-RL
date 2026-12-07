@@ -1,0 +1,77 @@
+[
+  {
+    "action": -1.0,
+    "episodes": 10,
+    "mean_followup_touches": 7.0,
+    "paddle_hits_ge9": 0,
+    "contacts": 10,
+    "wall_rate": 1.0,
+    "mean_out_v": [
+      -0.888,
+      2.779,
+      1.291
+    ],
+    "mean_receive_x": -0.25999999999999995,
+    "mean_receive_dist": 0.38359208713536624
+  },
+  {
+    "action": -0.5,
+    "episodes": 10,
+    "mean_followup_touches": 7.0,
+    "paddle_hits_ge9": 0,
+    "contacts": 10,
+    "wall_rate": 1.0,
+    "mean_out_v": [
+      -0.88,
+      2.727,
+      1.266
+    ],
+    "mean_receive_x": NaN,
+    "mean_receive_dist": 0.43336844489291126
+  },
+  {
+    "action": 0.0,
+    "episodes": 10,
+    "mean_followup_touches": 7.0,
+    "paddle_hits_ge9": 0,
+    "contacts": 10,
+    "wall_rate": 1.0,
+    "mean_out_v": [
+      -0.856,
+      2.577,
+      1.227
+    ],
+    "mean_receive_x": -0.171,
+    "mean_receive_dist": 0.3738938951604659
+  },
+  {
+    "action": 0.5,
+    "episodes": 10,
+    "mean_followup_touches": 7.0,
+    "paddle_hits_ge9": 0,
+    "contacts": 10,
+    "wall_rate": 1.0,
+    "mean_out_v": [
+      -0.83,
+      2.407,
+      1.194
+    ],
+    "mean_receive_x": NaN,
+    "mean_receive_dist": 0.4983521632572649
+  },
+  {
+    "action": 1.0,
+    "episodes": 10,
+    "mean_followup_touches": 7.0,
+    "paddle_hits_ge9": 0,
+    "contacts": 10,
+    "wall_rate": 1.0,
+    "mean_out_v": [
+      -0.808,
+      2.267,
+      1.173
+    ],
+    "mean_receive_x": NaN,
+    "mean_receive_dist": 0.5605629599429359
+  }
+]
