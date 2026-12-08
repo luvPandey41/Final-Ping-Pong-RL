@@ -7,7 +7,7 @@ import mujoco
 import numpy as np
 from gymnasium import spaces
 
-ENVIRONMENT_VERSION = 93
+ENVIRONMENT_VERSION = 99
 SCENE_PATH = Path(__file__).resolve().parents[1] / "mujoco_menagerie/trs_so_arm100/pingpong_scene.xml"
 JOINT_NAMES = ("Rotation", "Pitch", "Elbow", "Wrist_Pitch", "Wrist_Roll", "Jaw")
 READY_POSE = np.array([-1.54, -3.32, 0.34, -0.0332, -1.93, -0.174])
@@ -60,18 +60,25 @@ SEVENTH_CONTACT_STROKE_FORWARD_COMPONENT = 5.0
 SEVENTH_CONTACT_OVERSHOOT_DISTANCE = 0.60
 EIGHTH_CONTACT_LIFT_RANGE = (4.5, 4.5)
 EIGHTH_CONTACT_OVERSHOOT_DISTANCE = 0.30
-EIGHTH_CONTACT_LATERAL_AIM_RANGE = (-4.0, 4.0)
+# The eighth return used the model's saturated leftward aim, which sent the
+# next receive well outside the reachable box. Keep its lateral target near
+# the range used by preceding late contacts.
+EIGHTH_CONTACT_LATERAL_AIM_RANGE = (-2.0, 0.0)
 # The eighth-hit aim used to affect only the paddle face normal. The robot
 # could not realize that lateral request reliably, so give this late stroke
 # a small sideways drive component as well. Earlier, validated contacts keep
 # their existing straight-through path.
-EIGHTH_CONTACT_LATERAL_STROKE_GAIN = 0.60
+EIGHTH_CONTACT_LATERAL_STROKE_GAIN = 0.30
 EIGHTH_CONTACT_STRIKE_WINDOW_RANGE = (0.21, 0.45)
 NINTH_CONTACT_STRIKE_WINDOW_RANGE = (0.24, 0.48)
 NINTH_CONTACT_OVERSHOOT_DISTANCE = 0.24
 LATE_RETURN_PREPOSITION_TOUCH_THRESHOLD = 7
 LATE_RETURN_ACTUATOR_FORCE_SCALE = 2.5
 LATE_RECEIVE_ELBOW_MIN = -0.55
+# The eighth paddle hit is already a reliable contact and should retain its
+# established controller. Reserve the extended wrist and force settings for
+# receiving the following shot and later contacts.
+LATE_RECEIVE_WRIST_TOUCH_THRESHOLD = 7
 LATE_RETURN_LATERAL_AIM_RANGE = (-1.5, -0.5)
 # The sixth-contact shot was leaving the wall face on its right edge even at
 # maximum leftward aim. Give this one contact a wider leftward range to sweep.
@@ -103,6 +110,7 @@ WALL_MINIMUM_TARGET_HEIGHT = 0.20
 WALL_HEIGHT_TRANSITION = 0.08
 WALL_HEIGHT_REWARD_SCALE = 8.0
 FINAL_RETURN_ORIENTATION_GAIN = 0.80
+EIGHTH_CONTACT_ORIENTATION_GAIN = 0.40
 FOLLOWUP_CONTACT_REWARD = 16.0
 WALL_FIRST_EVENT_REWARD = 2.0
 LEGAL_RETURN_BOUNCE_REWARD = 3.0
@@ -303,7 +311,10 @@ class PingPongEnv(gym.Env):
     def _solve_paddle_pose(self, target_position, target_normal):
         """Prioritize reaching the strike point, then align the paddle face."""
         late_receive = self._phase >= 2 and self._touches >= 7
-        late_pitch = self._phase == 3 and self._touches >= 6
+        late_pitch = (
+            self._phase == 3
+            and self._touches >= LATE_RECEIVE_WRIST_TOUCH_THRESHOLD
+        )
         if late_receive:
             self.model.jnt_range[self.joint_ids[2], 0] = LATE_RECEIVE_ELBOW_MIN
             self.model.actuator_ctrlrange[self.actuator_ids[2], 0] = (
@@ -357,8 +368,15 @@ class PingPongEnv(gym.Env):
             # Keep the Cartesian crossing as the main task during approach.
             joint_delta = position_delta
         elif self._phase >= 1:
-            # Preserve the validated final-strike orientation solve.
-            joint_delta = position_delta + FINAL_RETURN_ORIENTATION_GAIN * orientation_delta
+            # Preserve the validated solve for established returns. At the
+            # eighth paddle contact, allow a separately tuned face correction
+            # while retaining the same position-first null-space solve.
+            orientation_gain = (
+                EIGHTH_CONTACT_ORIENTATION_GAIN
+                if self._phase == 3 and self._touches == 6
+                else FINAL_RETURN_ORIENTATION_GAIN
+            )
+            joint_delta = position_delta + orientation_gain * orientation_delta
         else:
             joint_delta = position_delta + PADDLE_ORIENTATION_GAIN * orientation_delta
         joint_step_limit = (
@@ -403,7 +421,10 @@ class PingPongEnv(gym.Env):
             # correction: their desired faces have a strong upward component
             # that the position-first IK leaves unrealized. Keep this depth-
             # gated so the seven proven earlier contacts retain their motion.
-            if self._phase == 3 and self._touches >= 6:
+            if (
+                self._phase == 3
+                and self._touches >= LATE_RECEIVE_WRIST_TOUCH_THRESHOLD
+            ):
                 pitch_qpos = self.qpos_ids[3]
                 original_pitch = float(self.data.qpos[pitch_qpos])
                 epsilon = 0.005

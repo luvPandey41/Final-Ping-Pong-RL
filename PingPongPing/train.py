@@ -34,8 +34,27 @@ def actor_head_for_touch_count(touch_count):
     return "late"
 
 
+def copy_actor_to_later_touches(model, touch_count):
+    """Carry a trained late-shot behavior forward without changing earlier heads."""
+    source = actor_head_for_touch_count(touch_count)
+    if source == "deep":
+        targets = ("endgame", "marathon")
+    elif source == "endgame":
+        targets = ("marathon",)
+    else:
+        targets = ()
+    with torch.no_grad():
+        for target in targets:
+            getattr(model, f"{target}_actor").load_state_dict(
+                getattr(model, f"{source}_actor").state_dict()
+            )
+            getattr(model, f"{target}_log_std").copy_(
+                getattr(model, f"{source}_log_std")
+            )
+
+
 def update(model, optimizer, data, opening_teacher, behavior_teacher,
-           actor_train_touch_count):
+           actor_train_touch_count, active_policy_anchor_scale):
     advantages = np.zeros(len(data["rewards"]), dtype=np.float32)
     next_advantage = 0.0
     for i in reversed(range(len(advantages))):
@@ -129,7 +148,7 @@ def update(model, optimizer, data, opening_teacher, behavior_teacher,
             loss = (
                 policy_loss + 0.5 * value_loss - 0.003 * entropy
                 + POLICY_TEACHER_ANCHOR_SCALE * policy_anchor
-                + ACTIVE_POLICY_ANCHOR_SCALE * active_policy_anchor
+                + active_policy_anchor_scale * active_policy_anchor
             )
             optimizer.zero_grad(set_to_none=True)
             loss.backward()
@@ -150,6 +169,15 @@ def main():
         "--actor-train-touch-count", type=int,
         default=DEFAULT_ACTOR_TRAIN_TOUCH_COUNT,
         help="Touch count whose late-return actor is trained; 6 targets the eighth paddle hit.",
+    )
+    parser.add_argument(
+        "--generalize-to-later-touches", action="store_true",
+        help="Copy the trained late actor into later-touch heads while preserving earlier heads.",
+    )
+    parser.add_argument(
+        "--active-policy-anchor-scale", type=float,
+        default=ACTIVE_POLICY_ANCHOR_SCALE,
+        help="Strength of the behavior anchor on the selected late actor (0 permits larger changes).",
     )
     parser.add_argument("--checkpoint", type=Path, default=Path("models/policy.pt"))
     parser.add_argument(
@@ -382,7 +410,10 @@ def main():
         update(model, optimizer, {
             key: np.asarray(value, dtype=np.float32)
             for key, value in rollout.items()
-        }, opening_teacher, behavior_teacher, args.actor_train_touch_count)
+        }, opening_teacher, behavior_teacher, args.actor_train_touch_count,
+           args.active_policy_anchor_scale)
+        if args.generalize_to_later_touches:
+            copy_actor_to_later_touches(model, args.actor_train_touch_count)
         args.checkpoint.parent.mkdir(parents=True, exist_ok=True)
         torch.save({
             "model": model.state_dict(), "opening_teacher": opening_teacher.state_dict(),
